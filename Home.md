@@ -6,3 +6,5 @@
 
 ## 기능 정의
 * [Business Rule](https://github.com/f-lab-edu/Brothers-of-Study/wiki/Business-Rule)
+
+## ERD 설계
