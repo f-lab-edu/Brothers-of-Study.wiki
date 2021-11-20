@@ -3,8 +3,3 @@
 
 ## 사용 기술 및 개발 환경
 - Java 11, Spring Boot, InteliJ, MySQL, MyBatis
-
-## 기능 정의
-* [Business Rule](https://github.com/f-lab-edu/Brothers-of-Study/wiki/Business-Rule)
-
-## ERD 설계
