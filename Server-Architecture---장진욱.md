@@ -1,10 +1,10 @@
 ### 1차 배포 아키텍처.
 
 - Github 에서 푸시하면 바로 서버에 반영되도록 작업. (따로 프로젝트 생성해서 작업했음.) 
-  - 1. Github 푸시하면 Jenkins 서버로 Webhook이 날아감.
-  - 2. 젠킨스 서버에서는 main 브랜치에 있는 Jenkinsfile을 실행.
-  - 3. CI 과정을 거쳐 생성된 jar 파일을 SSH 프로토콜을 통해 WAS가 있는 서버로 전송 및 WAS에 존재하는 deploy.sh 실행
-  - 4. deploy.sh를 통해 실행중인 서버를 종료하고, 새로 받아온 jar파일을 실행.
+  - Github 푸시하면 Jenkins 서버로 Webhook이 날아감.
+  - 젠킨스 서버에서는 main 브랜치에 있는 Jenkinsfile을 실행.
+  - CI 과정을 거쳐 생성된 jar 파일을 SSH 프로토콜을 통해 WAS가 있는 서버로 전송 및 WAS에 존재하는 deploy.sh 실행
+  - deploy.sh를 통해 실행중인 서버를 종료하고, 새로 받아온 jar파일을 실행.
 
 - 도커는 사용하지 않았음.
   - 학습을 목적으로한 프로젝트이기때문에 도커를 사용하지 않는 것이 더 도움될거라고 판단.
