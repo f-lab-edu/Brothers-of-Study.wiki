@@ -1,7 +1,5 @@
 # 배포 아키텍처.
 
-현재 MySQL Replication을 제외하고 구현 완료.
-
 > 목표: Github 에 푸쉬하면 바로 분산 서버에 무중단 배포.
 
 ### 동작 시나리오.
@@ -32,6 +30,6 @@
 - Nginx
 - Jenkins
 - Redis-Cache, Redis-Session
-- MySQL
+- MySQL-Master, MySQL-Slave
 
 ![스크린샷 2021-12-21 오전 5 11 02](https://user-images.githubusercontent.com/74256905/146826751-04df6907-31dc-464f-a6a3-261588ee9670.png)
