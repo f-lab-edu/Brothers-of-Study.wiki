@@ -1,3 +1,3 @@
 ## 서버 아키텍처 1차 배포 레이아웃<br>
 <br>
-<img width="1018" alt="스크린샷 2022-01-03 오후 2 35 00" src="https://user-images.githubusercontent.com/54464320/147902023-3cc1c712-88e2-4aab-b3d1-e800700937d9.png">
+<img width="1057" alt="스크린샷 2022-01-03 오후 2 37 04" src="https://user-images.githubusercontent.com/54464320/147902104-959468cb-fdc0-4972-9a2f-03bc2227922d.png">
